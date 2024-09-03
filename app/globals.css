@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+    color: #212427;
+    background-image: linear-gradient(to right top, #dbcf5f, #cabf61, #bab063, #a9a164, #999265);
+}
