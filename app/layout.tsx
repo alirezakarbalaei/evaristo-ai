@@ -56,9 +56,9 @@ export default function RootLayout({
       </Head>
       <body className={IranYekan.className}>
         <ProvidersConfig>
-          <div className="flex min-h-screen flex-col items-center justify-between px-[24px] mx-auto">
+          <div className="flex min-h-screen flex-col items-center justify-between px-[10px] mx-auto">
             <DefaultTopBar />
-            <div className="flex flex-col items-center justify-between w-full min-w-full h-screen pb-[50px] pt-[90px]">
+            <div className="flex flex-col items-center justify-between w-full min-w-full h-screen py-[10px]">
               <Suspense fallback={<ClimbingBox />}>{children}</Suspense>
             </div>
           </div>

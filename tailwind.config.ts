@@ -20,7 +20,7 @@ const config = {
     extend: {
       colors: {
         brand: {
-          primary: "#fcf9ee",
+          primary: "#f5f5f5",
           secondary: "#999265",
           tertiary: "#dbcf5f",
         },
