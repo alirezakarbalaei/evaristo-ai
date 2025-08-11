@@ -47,8 +47,9 @@ const Conversations = () => {
   return (
     <div className="relative w-full h-full flex flex-col gap-[10px]">
         <div className="relative overflow-auto flex flex-col flex-2 flex-grow gap-[10px] h-full rounded-[10px] p-4">
-          {conversation.map((message, index) => (
+          {conversation.map((message, idx) => (
             <div
+            key={idx}
               className={cn("flex text-white rounded-[8px] p-2", {
                 "flex justify-end me-0 w-fit bg-[#4b4b4b]": message.role === "user",
                 "bg-brand-secondary": message.role === "assistant",
